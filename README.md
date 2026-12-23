@@ -18,5 +18,5 @@ Hızlı, düşük bellek tüketimli ve modern Windows web tarayıcısı. Bu depo
 
 ## Doğrulama Bilgileri (v0.2.1)
 
-- **Installer SHA-256:** `6b5e597955c801395ccfa7e462e0c3e3f9bc5fa64b05e1ceaae42011164ffa81`
+- **Installer SHA-256:** `25d763daaf04d1feaa01ee5ff273cf3f9f7a88d37c73593a40481823a6b0622a`
 - **Ed25519 Güncelleme Açık Anahtarı:** `6d4563b5a4e30d8f277d1698d4a1d989cd660aca45f9d4508fd7e810f2f0db6e`
